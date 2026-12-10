@@ -1,4 +1,4 @@
-export default function components/CtaForm.tsx({
+export default function CtaForm({
   label = "Réserver mon accès fondateur",
 }: {
   label?: string;
